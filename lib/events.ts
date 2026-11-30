@@ -490,6 +490,25 @@ export const childFriendlyEvents: EventItem[] = [
       "Verified on 30 November 2026 from Visit Gibraltar's live event listing. Christmas Day afternoon tea at the Sapphire Lounge Bar runs from 2:30pm to 5pm and includes children's entertainment in the Aurora Ballroom and a Santa visit. It costs £35 per adult, including a glass of cava, and £17.50 per child aged 0-12.",
   },
   {
+    slug: "sunborn-christmas-day-barbary-lunch-2026",
+    title: "Christmas Day Lunch at Barbary Restaurant & Bar",
+    summary:
+      "A Christmas Day buffet lunch with children's entertainment and a visit from Santa.",
+    status: "upcoming",
+    audience: "family",
+    cost: "£42-£85; under-4s eat free",
+    sortDate: "2026-12-25",
+    startLabel: "25 December 2026, 13:00-16:00",
+    venue: "Barbary Restaurant & Bar, Sunborn Gibraltar",
+    ageLabel: "Families; children under 4 eat free",
+    sourceName: "visitgibraltar.gi",
+    sourceUrl:
+      "https://www.visitgibraltar.gi/index.php/events/Christmas-Day-Lunch-at-Barbary-Restaurant",
+    imageUrl: "/blog/default-cover.svg",
+    note:
+      "Verified on 30 November 2026 from Visit Gibraltar's live event listing. The Christmas Day buffet at Barbary Restaurant & Bar runs from 1pm to 4pm, with a carving station, children's entertainment in the Aurora Ballroom and a Santa visit. It costs £85 per adult and £42 per child aged 4-12; children under 4 eat free.",
+  },
+  {
     slug: "gibraltar-new-years-celebrations-2026",
     title: "Gibraltar New Year's Celebrations",
     summary:
