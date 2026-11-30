@@ -36,7 +36,7 @@ export interface MumsItem {
   excludedDates?: string[];
 }
 
-export const eventsVerifiedDate = "26 November 2026";
+export const eventsVerifiedDate = "30 November 2026";
 
 export const childFriendlyEvents: EventItem[] = [
   {
@@ -81,70 +81,6 @@ export const childFriendlyEvents: EventItem[] = [
       "Verified on 12 November 2026 from Ditzy B's live Shop Calendar feed and ticket product. The calendar lists Drop-in Crafts for adults and teens on weekdays from 10:30am to 3:30pm, starting 1 December. The product lists a £15 standard ticket, ceramic painting from £10 plus the ceramic chosen, and alternative rates for project continuation or workshop/equipment use.",
   },
   {
-    slug: "believe-santa-is-stuck-2026",
-    title: "Believe: Santa Is Stuck",
-    summary:
-      "A festive show with music and dancing as a family, elves and familiar Christmas characters try to free Santa from a chimney.",
-    status: "upcoming",
-    audience: "family",
-    cost: "£15; tickets coming soon",
-    eventDates: [
-      { sortDate: "2026-11-27", startLabel: "27 November 2026, 19:00" },
-      { sortDate: "2026-11-28", startLabel: "28 November 2026, 15:00" },
-      { sortDate: "2026-11-28", startLabel: "28 November 2026, 19:00" },
-    ],
-    endDate: "2026-11-28",
-    sortDate: "2026-11-27",
-    startLabel: "27-28 November 2026",
-    venue: "Inces Hall Theatre",
-    ageLabel: "Families; check age suitability with organiser",
-    sourceName: "buytickets.gi",
-    sourceUrl: "https://www.buytickets.gi/events/believe-santa-is-stuck-1396",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 22 October 2026 from the Musicians Association of Gibraltar's BuyTickets listing. Performances are at 7pm on 27 November and 3pm and 7pm on 28 November. Tickets are £15 and listed as coming soon; no age guidance is published.",
-  },
-  {
-    slug: "ditzyb-scale-model-workshop-2026",
-    title: "Scale Model Workshop",
-    summary:
-      "A hands-on workshop with scale modeller Roy Perez, covering model painting techniques and including a model plus use of paints, materials, and airbrushes.",
-    status: "upcoming",
-    audience: "teens",
-    cost: "£40",
-    sortDate: "2026-11-28",
-    startLabel: "28 November 2026, 10:00-15:00",
-    venue: "DitzyB Arts & Craft Supplies, Main Street",
-    ageLabel: "Older teens and adults",
-    sourceName: "Ditzy B",
-    sourceUrl:
-      "https://www.ditzyb.store/products/scale-model-workshop",
-    imageUrl:
-      "https://cdn.shopify.com/s/files/1/1085/5554/files/WhatsAppImage2026-09-16at16.10.31.jpg?v=1789571987",
-    note:
-      "Verified on 22 September 2026 from Ditzy B's live ticket product. The five-hour workshop runs from 10am to 3pm on Saturday 28 November, costs £40, includes a scale model and use of painting materials and airbrushes, and is designed for older teens and adults. Booking is essential and spaces are limited.",
-  },
-  {
-    slug: "masbro-cancer-relief-community-5k-fun-run-2026",
-    title: "Masbro + Cancer Relief Community 5K Fun Run",
-    summary:
-      "A community 5K fun run, jog or walk supporting Cancer Relief Gibraltar, with refreshments at the finish.",
-    status: "upcoming",
-    audience: "family",
-    cost: "Free for under-10s; £0-£10 otherwise",
-    sortDate: "2026-11-29",
-    startLabel: "29 November 2026, registration from 09:00; run at 10:00",
-    venue: "Wellington Boxing Club, Wellington Front",
-    ageLabel: "All ages; children under 10 run free",
-    sourceName: "buytickets.gi",
-    sourceUrl:
-      "https://www.buytickets.gi/events/masbro-cancer-relief-community-5k-fun-run-1353",
-    imageUrl:
-      "https://www.buytickets.gi/uploads/events/wQCwF_BuyTicket_Cancer_Relief_5K_Fun_Run_Poster.jpg",
-    note:
-      "Verified on 7 October 2026 from the live BuyTickets listing. The community event starts and finishes at Wellington Boxing Club on Sunday 29 November; registration opens at 9am and the 5K starts at 10am. Children under 10 run free, and proceeds support Cancer Relief Gibraltar.",
-  },
-  {
     slug: "tea-with-santa-sunborn-2026",
     title: "Tea with Santa",
     summary:
@@ -153,14 +89,13 @@ export const childFriendlyEvents: EventItem[] = [
     audience: "family",
     cost: "£18-£32; under-4s eat free",
     eventDates: [
-      { sortDate: "2026-11-28", startLabel: "28 November 2026, 14:30" },
       { sortDate: "2026-12-05", startLabel: "5 December 2026, 14:30" },
       { sortDate: "2026-12-12", startLabel: "12 December 2026, 14:30" },
       { sortDate: "2026-12-19", startLabel: "19 December 2026, 14:30" },
     ],
     endDate: "2026-12-19",
-    sortDate: "2026-11-28",
-    startLabel: "28 November-19 December 2026, Saturdays at 14:30",
+    sortDate: "2026-12-05",
+    startLabel: "5-19 December 2026, Saturdays at 14:30",
     venue: "Sunborn Gibraltar, Ocean Village",
     ageLabel: "Families; under-4s eat free",
     sourceName: "buytickets.gi",
@@ -178,14 +113,13 @@ export const childFriendlyEvents: EventItem[] = [
     audience: "family",
     cost: "£20-£48",
     eventDates: [
-      { sortDate: "2026-11-29", startLabel: "29 November 2026, 13:00" },
       { sortDate: "2026-12-06", startLabel: "6 December 2026, 13:00" },
       { sortDate: "2026-12-13", startLabel: "13 December 2026, 13:00" },
       { sortDate: "2026-12-20", startLabel: "20 December 2026, 13:00" },
     ],
     endDate: "2026-12-20",
-    sortDate: "2026-11-29",
-    startLabel: "29 November-20 December 2026, Sundays at 13:00",
+    sortDate: "2026-12-06",
+    startLabel: "6-20 December 2026, Sundays at 13:00",
     venue: "Sunborn Gibraltar, Ocean Village",
     ageLabel: "Families",
     sourceName: "buytickets.gi",
@@ -194,25 +128,6 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 5 November 2026 from the live BuyTickets listing. The family buffet and Santa visit run on four Sundays at 1pm; booking is mandatory.",
-  },
-  {
-    slug: "paul-riley-big-band-christmas-show-2026",
-    title: "The Paul Riley Big Band Christmas Show!",
-    summary:
-      "A festive big-band evening of Christmas classics and brass arrangements for the whole family.",
-    status: "upcoming",
-    audience: "family",
-    cost: "£4-£8",
-    sortDate: "2026-11-30",
-    startLabel: "30 November 2026, 19:00",
-    venue: "Inces Hall Theatre",
-    ageLabel: "All ages",
-    sourceName: "buytickets.gi",
-    sourceUrl:
-      "https://www.buytickets.gi/events/the-paul-riley-big-band-christmas-show-1412",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 3 November 2026 from the live BuyTickets listing. The Musicians Association of Gibraltar presents the show at 7pm on 30 November as part of Golden Week; tickets are £4-£8 and the organiser describes it as perfect for the whole family.",
   },
   {
     slug: "soniquete-por-navidad-2026",
@@ -474,6 +389,50 @@ export const childFriendlyEvents: EventItem[] = [
       "Verified on 25 November 2026 from the live BuyTickets listing. Carmen Beltrán y sus Canasteros bring an Andalusian Christmas Zambomba to Inces Hall at 5pm, with flamenco, villancicos, palmas and rumbas. The organiser invites families and friends to join the celebration; tickets are £25-£32 and no specific age guidance is published.",
   },
   {
+    slug: "tea-with-santa-mons-calpe-suite-2026",
+    title: "Tea with Santa at Mons Calpe Suite",
+    summary:
+      "A festive afternoon tea with Santa at the Top of the Rock, including complimentary return cable-car travel with a booking.",
+    status: "upcoming",
+    audience: "family",
+    cost: "See organiser",
+    eventDates: [
+      { sortDate: "2026-12-20", startLabel: "20 December 2026, reservations 12:00-16:00" },
+      { sortDate: "2026-12-21", startLabel: "21 December 2026, reservations 12:00-16:00" },
+      { sortDate: "2026-12-22", startLabel: "22 December 2026, reservations 12:00-16:00" },
+    ],
+    endDate: "2026-12-22",
+    sortDate: "2026-12-20",
+    startLabel: "20-22 December 2026, reservations 12:00-16:00",
+    venue: "Mons Calpe Suite, Top of the Rock",
+    ageLabel: "Families",
+    sourceName: "visitgibraltar.gi",
+    sourceUrl:
+      "https://www.visitgibraltar.gi/index.php/events/tea-with-santa-at-mons-calpe-suite",
+    imageUrl: "/blog/default-cover.svg",
+    note:
+      "Verified on 30 November 2026 from Visit Gibraltar's live event listing. Afternoon tea with Santa is available on 20, 21 and 22 December; reservations run from noon to 4pm and the last cable car down is at 5:45pm. Return cable-car travel is complimentary with a booking; contact the organiser for prices and reservations.",
+  },
+  {
+    slug: "sunborn-christmas-eve-dinner-2026",
+    title: "Christmas Eve Dinner at Sunborn Gibraltar",
+    summary:
+      "A family Christmas Eve dinner with festive dining, live music and a visit from Santa.",
+    status: "upcoming",
+    audience: "family",
+    cost: "£32-£65; under-4s eat free",
+    sortDate: "2026-12-24",
+    startLabel: "24 December 2026, 19:00-22:30",
+    venue: "Sunborn Gibraltar, Ocean Village",
+    ageLabel: "Families; under-4s eat free",
+    sourceName: "visitgibraltar.gi",
+    sourceUrl:
+      "https://www.visitgibraltar.gi/index.php/events/Christmas-Eve-Dinner-Sunborn-Gibraltar",
+    imageUrl: "/blog/default-cover.svg",
+    note:
+      "Verified on 30 November 2026 from Visit Gibraltar's live event listing. The Christmas Eve buffet at Barbary Restaurant & Bar or Christmas Eve menu at Sunborn Gastrobar runs from 7pm to 10:30pm, with live music and a Santa visit. It costs £65 per adult and £32 per child aged 4-12; children under 4 eat free.",
+  },
+  {
     slug: "sunborn-christmas-family-day-lunch-2026",
     title: "Christmas Family Day Lunch",
     summary:
@@ -491,6 +450,44 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 26 November 2026 from Visit Gibraltar's live event listing. Sunborn's Christmas Day buffet in the Aurora Ballroom runs from 1pm to 4pm, with a welcome drink, live music, children's entertainment and a Santa visit. It costs £85 per adult and £42 per child aged 4-12; children under 4 eat free.",
+  },
+  {
+    slug: "sunborn-christmas-day-gastrobar-lunch-2026",
+    title: "Christmas Day Lunch at Sunborn Gastrobar",
+    summary:
+      "A Christmas Day three-course lunch with children's entertainment and a visit from Santa.",
+    status: "upcoming",
+    audience: "family",
+    cost: "£42-£85; under-4s eat free",
+    sortDate: "2026-12-25",
+    startLabel: "25 December 2026, from 13:00",
+    venue: "Sunborn Gastrobar, Ocean Village",
+    ageLabel: "Families; children under 4 eat free",
+    sourceName: "visitgibraltar.gi",
+    sourceUrl:
+      "https://www.visitgibraltar.gi/index.php/events/christmas-day-lunch-at-sunborn-gastrobar",
+    imageUrl: "/blog/default-cover.svg",
+    note:
+      "Verified on 30 November 2026 from Visit Gibraltar's live event listing. The Christmas Day Gastrobar lunch begins at 1pm and includes a welcome drink, three-course menu, festive sharing sides, children's entertainment in the Aurora Ballroom and a Santa visit. It costs £85 per adult and £42 per child aged 4-12; children under 4 eat free.",
+  },
+  {
+    slug: "sunborn-christmas-day-afternoon-tea-2026",
+    title: "Christmas Day Afternoon Tea at Sapphire Lounge Bar",
+    summary:
+      "A Christmas Day afternoon tea with children's entertainment and a visit from Santa.",
+    status: "upcoming",
+    audience: "family",
+    cost: "£17.50-£35",
+    sortDate: "2026-12-25",
+    startLabel: "25 December 2026, 14:30-17:00",
+    venue: "Sapphire Lounge Bar, Sunborn Gibraltar",
+    ageLabel: "Families; children ages 0-12",
+    sourceName: "visitgibraltar.gi",
+    sourceUrl:
+      "https://www.visitgibraltar.gi/index.php/events/Christmas-Day-Afternoon-Tea-Sapphire-Lounge-Bar",
+    imageUrl: "/blog/default-cover.svg",
+    note:
+      "Verified on 30 November 2026 from Visit Gibraltar's live event listing. Christmas Day afternoon tea at the Sapphire Lounge Bar runs from 2:30pm to 5pm and includes children's entertainment in the Aurora Ballroom and a Santa visit. It costs £35 per adult, including a glass of cava, and £17.50 per child aged 0-12.",
   },
   {
     slug: "gibraltar-new-years-celebrations-2026",
@@ -529,6 +526,36 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 1 October 2026 from Gibraltar Cultural Services' live calendar feed and announcement. The parade is confirmed for 5 January 2027; a start time and route are not yet published.",
+  },
+  {
+    slug: "camelot-the-pantomime-2027",
+    title: "Camelot the Pantomime",
+    summary:
+      "A lively, audience-participation pantomime of songs, silliness and adventure in Camelot.",
+    status: "upcoming",
+    audience: "family",
+    cost: "£10-£12",
+    eventDates: [
+      { sortDate: "2027-01-21", startLabel: "21 January 2027, 19:30" },
+      { sortDate: "2027-01-22", startLabel: "22 January 2027, 19:30" },
+      { sortDate: "2027-01-23", startLabel: "23 January 2027, 14:30" },
+      { sortDate: "2027-01-23", startLabel: "23 January 2027, 19:30" },
+      { sortDate: "2027-01-24", startLabel: "24 January 2027, 14:30" },
+      { sortDate: "2027-01-28", startLabel: "28 January 2027, 19:30" },
+      { sortDate: "2027-01-29", startLabel: "29 January 2027, 19:30" },
+      { sortDate: "2027-01-30", startLabel: "30 January 2027, 14:30" },
+      { sortDate: "2027-01-30", startLabel: "30 January 2027, 19:30" },
+    ],
+    endDate: "2027-01-30",
+    sortDate: "2027-01-21",
+    startLabel: "21-30 January 2027; selected afternoons and evenings",
+    venue: "Inces Hall Theatre",
+    ageLabel: "All ages",
+    sourceName: "buytickets.gi",
+    sourceUrl: "https://www.buytickets.gi/events/camelot-the-pantomime-1420",
+    imageUrl: "/blog/default-cover.svg",
+    note:
+      "Verified on 30 November 2026 from the live BuyTickets listing. Theatre Makers' pantomime runs across nine performances from 21 to 30 January and is suitable for all ages. Booster seats are available at the door on a first-come basis, and lifts are available for reduced-mobility and wheelchair users.",
   },
   {
     slug: "young-artist-competition-exhibition-2027",
