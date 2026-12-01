@@ -36,7 +36,7 @@ export interface MumsItem {
   excludedDates?: string[];
 }
 
-export const eventsVerifiedDate = "30 November 2026";
+export const eventsVerifiedDate = "1 December 2026";
 
 export const childFriendlyEvents: EventItem[] = [
   {
@@ -368,6 +368,25 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 7 November 2026 from the live BuyTickets listing. David Morales brings flamenco dance, Christmas carols and traditional instruments to the John Mackintosh Hall at 6pm, with the organiser presenting it as a way to share festive traditions with younger generations.",
+  },
+  {
+    slug: "bayside-christmas-concert-2026",
+    title: "Bayside Christmas Concert 2026",
+    summary:
+      "A festive evening of music, dance and drama presented by Bayside School students.",
+    status: "upcoming",
+    audience: "teens",
+    cost: "£8",
+    sortDate: "2026-12-17",
+    startLabel: "17 December 2026, 19:30",
+    venue: "Bayside School",
+    ageLabel: "School-age performers, families and supporters",
+    sourceName: "buytickets.gi",
+    sourceUrl:
+      "https://www.buytickets.gi/events/bayside-christmas-concert-2026-1428",
+    imageUrl: "/blog/default-cover.svg",
+    note:
+      "Verified on 1 December 2026 from the live BuyTickets listing. Bayside School's Music, Dance and Drama departments present festive entertainment on Thursday 17 December at 7:30pm; doors open at 7pm and tickets cost £8.",
   },
   {
     slug: "gibraltars-big-zambomba-2026",
