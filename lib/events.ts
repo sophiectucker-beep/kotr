@@ -36,7 +36,7 @@ export interface MumsItem {
   excludedDates?: string[];
 }
 
-export const eventsVerifiedDate = "1 December 2026";
+export const eventsVerifiedDate = "3 December 2026";
 
 export const childFriendlyEvents: EventItem[] = [
   {
@@ -128,26 +128,6 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 5 November 2026 from the live BuyTickets listing. The family buffet and Santa visit run on four Sundays at 1pm; booking is mandatory.",
-  },
-  {
-    slug: "soniquete-por-navidad-2026",
-    title: "Soniquete por Navidad",
-    summary:
-      "A community-focused traditional Andalusian Christmas celebration with villancicos, flamenco guitar, handclapping and cajón.",
-    status: "upcoming",
-    audience: "family",
-    cost: "£4-£8",
-    sortDate: "2026-12-02",
-    startLabel: "2 December 2026, 19:00",
-    venue: "Inces Hall Theatre",
-    ageLabel: "Families; check suitability with organiser",
-    sourceName: "buytickets.gi",
-    sourceUrl:
-      "https://www.buytickets.gi/events/soniquete-por-navidad-1414",
-    imageUrl:
-      "https://www.buytickets.gi/uploads/events/7ae9h_Event_covers__52_.png",
-    note:
-      "Verified on 20 November 2026 from the live BuyTickets listing. The Musicians Association of Gibraltar and the Ministry of Equality, Employment, Culture and Tourism present this traditional Zambomba celebration at 7pm on Wednesday 2 December, with doors at 6:30pm. The listing describes a lively, community-focused event with villancicos, flamenco guitar, rhythmic handclapping and cajón; tickets cost £4-£8 and no specific age guidance is published.",
   },
   {
     slug: "gema-christmas-workshop-2026",
@@ -242,22 +222,22 @@ export const childFriendlyEvents: EventItem[] = [
   },
   {
     slug: "golden-week-family-bingo-2026",
-    title: "Golden Week Family Bingo",
+    title: "Golden Bingo",
     summary:
-      "A family bingo evening during Golden Week, the community programme that brings generations together.",
+      "A Golden Week bingo afternoon with tea, music and a raffle, welcoming older people with family and friends of all ages.",
     status: "upcoming",
     audience: "family",
-    cost: "See organiser",
+    cost: "£10",
     sortDate: "2026-12-09",
-    startLabel: "9 December 2026; time to be confirmed",
+    startLabel: "9 December 2026, 16:30",
     venue: "Calpe Rowing Club",
     ageLabel: "Families and all ages",
     sourceName: "gibraltar.gov.gi",
     sourceUrl:
-      "https://www.gibraltar.gov.gi/press-releases/second-golden-week-to-celebrate-older-people-and-build-connections-across-our-community-8952026-12583",
+      "https://www.gibraltar.gov.gi/press-releases/golden-week-returns-with-a-celebration-of-friendship-fun-and-community-9542026-12650",
     imageUrl: "/blog/default-cover.svg",
     note:
-      "Verified on 26 November 2026 from HM Government's Golden Week announcement. The Ministry of Equality's programme includes a family bingo evening at Calpe Rowing Club on Wednesday 9 December; tickets are available from BookGem or from the Ministry on 200 42509. The organiser has not published a time or price.",
+      "Verified on 3 December 2026 from HM Government's updated Golden Week announcement. Golden Bingo is at Calpe Rowing Club at 4:30pm on Wednesday 9 December, with afternoon tea, music and a raffle. It is for people aged 60 and over, and family and friends of all ages are encouraged to join; tickets are £10 from BookGem Bookshop, with proceeds for GBC Open Day.",
   },
   {
     slug: "danza-academy-choreography-competition-2026",
@@ -307,6 +287,24 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 12 November 2026 from HM Government's official programme. Christmas Saturdays bring family-friendly entertainment to Main Street: Renditions Choir, GFA Play Makers, DJs, GBC Open Day and bands on 5 December; and On-X, school choir, bands and a Lindsay Olivero flamenco Zambomba on 12 December.",
+  },
+  {
+    slug: "ditzyb-christmas-ceramic-painting-2026",
+    title: "Christmas Ceramic Painting",
+    summary:
+      "A festive ceramic-painting workshop at Ditzy B for families and young makers.",
+    status: "upcoming",
+    audience: "family",
+    cost: "£15",
+    sortDate: "2026-12-12",
+    startLabel: "12 December 2026; contact organiser for time",
+    venue: "DitzyB Arts & Craft Supplies, Main Street",
+    ageLabel: "Families; check suitability with organiser",
+    sourceName: "Ditzy B",
+    sourceUrl: "https://www.ditzyb.store/products/christmas-ceramic-painting",
+    imageUrl: "/blog/default-cover.svg",
+    note:
+      "Verified on 3 December 2026 from Ditzy B's live Shop Calendar listing and ticket product. The Christmas ceramic-painting workshop is listed for 12 December and costs £15; the organiser has not published age guidance or a session time on the accessible listing.",
   },
   {
     slug: "christmas-on-strings-2026",
@@ -433,6 +431,24 @@ export const childFriendlyEvents: EventItem[] = [
       "Verified on 30 November 2026 from Visit Gibraltar's live event listing. Afternoon tea with Santa is available on 20, 21 and 22 December; reservations run from noon to 4pm and the last cable car down is at 5:45pm. Return cable-car travel is complimentary with a booking; contact the organiser for prices and reservations.",
   },
   {
+    slug: "ditzyb-kids-christmas-workshop-2026",
+    title: "Kid's Christmas Workshop",
+    summary:
+      "A festive craft workshop at Ditzy B, open to all ages with younger children accompanied by an adult.",
+    status: "upcoming",
+    audience: "kids",
+    cost: "£20",
+    sortDate: "2026-12-22",
+    startLabel: "22 December 2026; contact organiser for time",
+    venue: "DitzyB Arts & Craft Supplies, Main Street",
+    ageLabel: "All ages; under-6s must be accompanied",
+    sourceName: "Ditzy B",
+    sourceUrl: "https://www.ditzyb.store/products/kids-christmas-workshop",
+    imageUrl: "/blog/default-cover.svg",
+    note:
+      "Verified on 3 December 2026 from Ditzy B's live Shop Calendar listing and ticket product. The workshop is listed for 22 December, costs £20, is open to all ages, and requires children under 6 to be accompanied. The organiser has not published a session time on the accessible listing.",
+  },
+  {
     slug: "sunborn-christmas-eve-dinner-2026",
     title: "Christmas Eve Dinner at Sunborn Gibraltar",
     summary:
@@ -531,20 +547,21 @@ export const childFriendlyEvents: EventItem[] = [
     slug: "gibraltar-new-years-celebrations-2026",
     title: "Gibraltar New Year's Celebrations",
     summary:
-      "Gibraltar's official community celebrations to welcome the new year.",
+      "Gibraltar's official community celebration to welcome 2027, with DJs, live music, fireworks and a midnight countdown.",
     status: "upcoming",
     audience: "family",
     cost: "See organiser",
     sortDate: "2026-12-31",
-    startLabel: "31 December 2026",
-    venue: "Venue to be announced",
+    endDate: "2027-01-01",
+    startLabel: "31 December 2026, 14:00-18:00 and 22:30-03:00",
+    venue: "Casemates Square",
     ageLabel: "All ages",
-    sourceName: "culture.gi",
+    sourceName: "gibraltar.gov.gi",
     sourceUrl:
-      "https://www.culture.gi/news/autumn-cultural-programme-2026/",
+      "https://www.gibraltar.gov.gi/press-releases/gibraltar-gets-ready-to-welcome-2027-with-new-years-eve-celebrations-at-casemates-square-9512026-12646",
     imageUrl: "/blog/default-cover.svg",
     note:
-      "Verified on 17 September 2026 from Gibraltar Cultural Services' official Autumn Cultural Programme. New Year's Celebrations are listed for 31 December; the organiser has not yet published a time, venue, or programme details.",
+      "Verified on 3 December 2026 from HM Government's official announcement. The afternoon programme at Casemates Square runs from 2pm to 6pm with DJs Nate, Johnny Harper and Michael Crome. Live music and entertainment resume from 10:30pm until 3am, with NY Collective, DJ Jonathan Collado, fireworks and a midnight countdown hosted by James Neish and Miss Gibraltar, Janelle Ticknell-Smith.",
   },
   {
     slug: "three-kings-cavalcade-2027",
