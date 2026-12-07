@@ -36,7 +36,7 @@ export interface MumsItem {
   excludedDates?: string[];
 }
 
-export const eventsVerifiedDate = "3 December 2026";
+export const eventsVerifiedDate = "7 December 2026";
 
 export const childFriendlyEvents: EventItem[] = [
   {
@@ -89,13 +89,12 @@ export const childFriendlyEvents: EventItem[] = [
     audience: "family",
     cost: "£18-£32; under-4s eat free",
     eventDates: [
-      { sortDate: "2026-12-05", startLabel: "5 December 2026, 14:30" },
       { sortDate: "2026-12-12", startLabel: "12 December 2026, 14:30" },
       { sortDate: "2026-12-19", startLabel: "19 December 2026, 14:30" },
     ],
     endDate: "2026-12-19",
-    sortDate: "2026-12-05",
-    startLabel: "5-19 December 2026, Saturdays at 14:30",
+    sortDate: "2026-12-12",
+    startLabel: "12-19 December 2026, Saturdays at 14:30",
     venue: "Sunborn Gibraltar, Ocean Village",
     ageLabel: "Families; under-4s eat free",
     sourceName: "buytickets.gi",
@@ -113,13 +112,12 @@ export const childFriendlyEvents: EventItem[] = [
     audience: "family",
     cost: "£20-£48",
     eventDates: [
-      { sortDate: "2026-12-06", startLabel: "6 December 2026, 13:00" },
       { sortDate: "2026-12-13", startLabel: "13 December 2026, 13:00" },
       { sortDate: "2026-12-20", startLabel: "20 December 2026, 13:00" },
     ],
     endDate: "2026-12-20",
-    sortDate: "2026-12-06",
-    startLabel: "6-20 December 2026, Sundays at 13:00",
+    sortDate: "2026-12-13",
+    startLabel: "13-20 December 2026, Sundays at 13:00",
     venue: "Sunborn Gibraltar, Ocean Village",
     ageLabel: "Families",
     sourceName: "buytickets.gi",
@@ -151,26 +149,6 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 26 November 2026 from the live BuyTickets listing. Gibraltar Cultural Services' festive papercraft workshop is at GEMA Art Gallery on 3 and 17 December, from 4:30pm to 5:30pm. It is for ages 6-12, costs £5, welcomes parents to take part, and asks families to contact the organiser in advance if a child needs additional support.",
-  },
-  {
-    slug: "ghs-christmas-flower-show-2026",
-    title: "GHS Christmas Flower Show",
-    summary:
-      "A festive flower show with creative youth entry categories and seasonal displays to visit at John Mackintosh Hall.",
-    status: "upcoming",
-    audience: "family",
-    cost: "Free for children and GHS members; £10 non-members",
-    endDate: "2026-12-04",
-    sortDate: "2026-11-30",
-    startLabel: "30 November-4 December 2026",
-    venue: "Lower Exhibition Room, John Mackintosh Hall",
-    ageLabel: "Children and teens; youth categories up to 17",
-    sourceName: "Gibraltar Horticultural Society",
-    sourceUrl:
-      "https://gibraltarhorticulturalsociety.com/xmas-flower-show",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 25 November 2026 from the Gibraltar Horticultural Society's official event page. Children can enter any category free, with dedicated youth classes for natural-material Christmas decorations, pine-cone decorations and winter holiday displays; judging is split into up-to-11 and ages 12-17 groups. Entries are delivered on 30 November, judging is on 1 December, and the show closes on 4 December.",
   },
   {
     slug: "wonder-of-christmas-2026",
@@ -269,16 +247,12 @@ export const childFriendlyEvents: EventItem[] = [
     cost: "See organiser",
     eventDates: [
       {
-        sortDate: "2026-12-05",
-        startLabel: "5 December 2026",
-      },
-      {
         sortDate: "2026-12-12",
         startLabel: "12 December 2026",
       },
     ],
-    sortDate: "2026-12-05",
-    startLabel: "5 December, 10:30-15:00; 12 December, 10:30-14:30",
+    sortDate: "2026-12-12",
+    startLabel: "12 December 2026, 10:30-14:30",
     venue: "Main Street, Casemates Square and Cathedral Square",
     ageLabel: "All ages",
     sourceName: "gibraltar.gov.gi",
@@ -286,7 +260,31 @@ export const childFriendlyEvents: EventItem[] = [
       "https://www.gibraltar.gov.gi/press-releases/christmas-saturdays-in-town-2026-8812026-12568",
     imageUrl: "/blog/default-cover.svg",
     note:
-      "Verified on 12 November 2026 from HM Government's official programme. Christmas Saturdays bring family-friendly entertainment to Main Street: Renditions Choir, GFA Play Makers, DJs, GBC Open Day and bands on 5 December; and On-X, school choir, bands and a Lindsay Olivero flamenco Zambomba on 12 December.",
+      "Verified on 7 December 2026 from HM Government's official programme. The remaining Christmas Saturday brings family-friendly entertainment to Main Street on 12 December, including On-X, the St. Joseph's Upper Primary School Choir, bands and a Lindsay Olivero flamenco Zambomba.",
+  },
+  {
+    slug: "believe-once-upon-a-christmas-2026",
+    title: "Believe: Once Upon A Christmas",
+    summary:
+      "A festive Christmas spectacular featuring Danza Academy, the MAG band and Father Christmas.",
+    status: "upcoming",
+    audience: "family",
+    cost: "See organiser",
+    eventDates: [
+      { sortDate: "2026-12-13", startLabel: "13 December 2026" },
+      { sortDate: "2026-12-14", startLabel: "14 December 2026" },
+    ],
+    endDate: "2026-12-14",
+    sortDate: "2026-12-13",
+    startLabel: "13-14 December 2026",
+    venue: "See organiser",
+    ageLabel: "Entire family",
+    sourceName: "visitgibraltar.gi",
+    sourceUrl:
+      "https://www.visitgibraltar.gi/events/believe-once-upon-a-christmas",
+    imageUrl: "/blog/default-cover.svg",
+    note:
+      "Verified on 7 December 2026 from Visit Gibraltar's live event listing. The Musicians Association of Gibraltar and Andria Olivares present this Christmas spectacular on 13 and 14 December, featuring Danza Academy, the MAG band and Father Christmas; the organiser describes it as an event for the entire family. Contact the organiser for venue, times and tickets.",
   },
   {
     slug: "ditzyb-christmas-ceramic-painting-2026",
