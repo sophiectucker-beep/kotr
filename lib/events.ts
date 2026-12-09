@@ -36,7 +36,7 @@ export interface MumsItem {
   excludedDates?: string[];
 }
 
-export const eventsVerifiedDate = "7 December 2026";
+export const eventsVerifiedDate = "9 December 2026";
 
 export const childFriendlyEvents: EventItem[] = [
   {
@@ -151,30 +151,6 @@ export const childFriendlyEvents: EventItem[] = [
       "Verified on 26 November 2026 from the live BuyTickets listing. Gibraltar Cultural Services' festive papercraft workshop is at GEMA Art Gallery on 3 and 17 December, from 4:30pm to 5:30pm. It is for ages 6-12, costs £5, welcomes parents to take part, and asks families to contact the organiser in advance if a child needs additional support.",
   },
   {
-    slug: "wonder-of-christmas-2026",
-    title: "The Wonder of Christmas",
-    summary:
-      "A festive choral concert of harmonies and Christmas favourites by Harmonics Choir.",
-    status: "upcoming",
-    audience: "family",
-    cost: "£15",
-    eventDates: [
-      { sortDate: "2026-12-07", startLabel: "7 December 2026, 19:30" },
-      { sortDate: "2026-12-08", startLabel: "8 December 2026, 19:30" },
-    ],
-    endDate: "2026-12-08",
-    sortDate: "2026-12-07",
-    startLabel: "7-8 December 2026, 19:30",
-    venue: "Holy Trinity Cathedral",
-    ageLabel: "All ages",
-    sourceName: "buytickets.gi",
-    sourceUrl:
-      "https://www.buytickets.gi/events/the-wonder-of-christmas-1394",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 7 November 2026 from the live BuyTickets listing. Harmonics Choir presents this festive concert at 7:30pm on Monday 7 and Tuesday 8 December at Holy Trinity Cathedral; tickets are £15.",
-  },
-  {
     slug: "gampa-christmas-sleepover-2026",
     title: "Christmas Sleepover",
     summary:
@@ -183,12 +159,11 @@ export const childFriendlyEvents: EventItem[] = [
     audience: "family",
     cost: "£10",
     eventDates: [
-      { sortDate: "2026-12-08", startLabel: "8 December 2026, 19:00" },
       { sortDate: "2026-12-09", startLabel: "9 December 2026, 19:00" },
     ],
     endDate: "2026-12-09",
-    sortDate: "2026-12-08",
-    startLabel: "8-9 December 2026, 19:00",
+    sortDate: "2026-12-09",
+    startLabel: "9 December 2026, 19:00",
     venue: "John Mackintosh Hall",
     ageLabel: "Entire family",
     sourceName: "buytickets.gi",
@@ -287,24 +262,6 @@ export const childFriendlyEvents: EventItem[] = [
       "Verified on 7 December 2026 from Visit Gibraltar's live event listing. The Musicians Association of Gibraltar and Andria Olivares present this Christmas spectacular on 13 and 14 December, featuring Danza Academy, the MAG band and Father Christmas; the organiser describes it as an event for the entire family. Contact the organiser for venue, times and tickets.",
   },
   {
-    slug: "ditzyb-christmas-ceramic-painting-2026",
-    title: "Christmas Ceramic Painting",
-    summary:
-      "A festive ceramic-painting workshop at Ditzy B for families and young makers.",
-    status: "upcoming",
-    audience: "family",
-    cost: "£15",
-    sortDate: "2026-12-12",
-    startLabel: "12 December 2026; contact organiser for time",
-    venue: "DitzyB Arts & Craft Supplies, Main Street",
-    ageLabel: "Families; check suitability with organiser",
-    sourceName: "Ditzy B",
-    sourceUrl: "https://www.ditzyb.store/products/christmas-ceramic-painting",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 3 December 2026 from Ditzy B's live Shop Calendar listing and ticket product. The Christmas ceramic-painting workshop is listed for 12 December and costs £15; the organiser has not published age guidance or a session time on the accessible listing.",
-  },
-  {
     slug: "christmas-on-strings-2026",
     title: "Concerts by Candlelight: Christmas on Strings",
     summary:
@@ -385,6 +342,25 @@ export const childFriendlyEvents: EventItem[] = [
       "Verified on 1 December 2026 from the live BuyTickets listing. Bayside School's Music, Dance and Drama departments present festive entertainment on Thursday 17 December at 7:30pm; doors open at 7pm and tickets cost £8.",
   },
   {
+    slug: "santa-claus-world-cup-xmas-weekend-2026",
+    title: "Santa Claus & World Cup Xmas Weekend",
+    summary:
+      "A family Christmas event with tea and a visit with Santa, children’s meals and live music at Ocean Village.",
+    status: "upcoming",
+    audience: "family",
+    cost: "£7 per child for Tea with Santa",
+    sortDate: "2026-12-18",
+    startLabel: "18 December 2026, 10:30-15:30; Tea with Santa 11:30-15:30",
+    venue: "Café Fresco, Ocean Village",
+    ageLabel: "Families and children",
+    sourceName: "visitgibraltar.gi",
+    sourceUrl:
+      "https://www.visitgibraltar.gi/events/santa-claus-world-cup-xmas-weekend",
+    imageUrl: "/blog/default-cover.svg",
+    note:
+      "Verified on 9 December 2026 from Visit Gibraltar's live event listing. Tea with Santa costs £7 per child and includes a Santa visit and photo, a gift and a children's meal. The event also includes live music from midday; reserve Tea with Santa through the organiser.",
+  },
+  {
     slug: "gibraltars-big-zambomba-2026",
     title: "Gibraltar's Big Zambomba",
     summary:
@@ -427,24 +403,6 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 30 November 2026 from Visit Gibraltar's live event listing. Afternoon tea with Santa is available on 20, 21 and 22 December; reservations run from noon to 4pm and the last cable car down is at 5:45pm. Return cable-car travel is complimentary with a booking; contact the organiser for prices and reservations.",
-  },
-  {
-    slug: "ditzyb-kids-christmas-workshop-2026",
-    title: "Kid's Christmas Workshop",
-    summary:
-      "A festive craft workshop at Ditzy B, open to all ages with younger children accompanied by an adult.",
-    status: "upcoming",
-    audience: "kids",
-    cost: "£20",
-    sortDate: "2026-12-22",
-    startLabel: "22 December 2026; contact organiser for time",
-    venue: "DitzyB Arts & Craft Supplies, Main Street",
-    ageLabel: "All ages; under-6s must be accompanied",
-    sourceName: "Ditzy B",
-    sourceUrl: "https://www.ditzyb.store/products/kids-christmas-workshop",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 3 December 2026 from Ditzy B's live Shop Calendar listing and ticket product. The workshop is listed for 22 December, costs £20, is open to all ages, and requires children under 6 to be accompanied. The organiser has not published a session time on the accessible listing.",
   },
   {
     slug: "sunborn-christmas-eve-dinner-2026",
