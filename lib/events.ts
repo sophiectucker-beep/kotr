@@ -36,7 +36,7 @@ export interface MumsItem {
   excludedDates?: string[];
 }
 
-export const eventsVerifiedDate = "9 December 2026";
+export const eventsVerifiedDate = "10 December 2026";
 
 export const childFriendlyEvents: EventItem[] = [
   {
@@ -149,48 +149,6 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 26 November 2026 from the live BuyTickets listing. Gibraltar Cultural Services' festive papercraft workshop is at GEMA Art Gallery on 3 and 17 December, from 4:30pm to 5:30pm. It is for ages 6-12, costs £5, welcomes parents to take part, and asks families to contact the organiser in advance if a child needs additional support.",
-  },
-  {
-    slug: "gampa-christmas-sleepover-2026",
-    title: "Christmas Sleepover",
-    summary:
-      "A festive family show in which a group of children set off on a magical journey to rediscover the spirit of Christmas.",
-    status: "upcoming",
-    audience: "family",
-    cost: "£10",
-    eventDates: [
-      { sortDate: "2026-12-09", startLabel: "9 December 2026, 19:00" },
-    ],
-    endDate: "2026-12-09",
-    sortDate: "2026-12-09",
-    startLabel: "9 December 2026, 19:00",
-    venue: "John Mackintosh Hall",
-    ageLabel: "Entire family",
-    sourceName: "buytickets.gi",
-    sourceUrl:
-      "https://www.buytickets.gi/events/christmas-sleepover-1424",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 18 November 2026 from the live BuyTickets listing. Gibraltar Academy of Music and Performing Arts presents a show about children at their annual Christmas sleepover who begin a magical journey to rediscover the spirit of Christmas. The organiser describes it as an exciting, fun-filled show for the entire family; performances are at 7pm on Tuesday 8 and Wednesday 9 December, with £10 tickets.",
-  },
-  {
-    slug: "golden-week-family-bingo-2026",
-    title: "Golden Bingo",
-    summary:
-      "A Golden Week bingo afternoon with tea, music and a raffle, welcoming older people with family and friends of all ages.",
-    status: "upcoming",
-    audience: "family",
-    cost: "£10",
-    sortDate: "2026-12-09",
-    startLabel: "9 December 2026, 16:30",
-    venue: "Calpe Rowing Club",
-    ageLabel: "Families and all ages",
-    sourceName: "gibraltar.gov.gi",
-    sourceUrl:
-      "https://www.gibraltar.gov.gi/press-releases/golden-week-returns-with-a-celebration-of-friendship-fun-and-community-9542026-12650",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 3 December 2026 from HM Government's updated Golden Week announcement. Golden Bingo is at Calpe Rowing Club at 4:30pm on Wednesday 9 December, with afternoon tea, music and a raffle. It is for people aged 60 and over, and family and friends of all ages are encouraged to join; tickets are £10 from BookGem Bookshop, with proceeds for GBC Open Day.",
   },
   {
     slug: "danza-academy-choreography-competition-2026",
