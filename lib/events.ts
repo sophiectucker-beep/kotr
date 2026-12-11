@@ -36,7 +36,7 @@ export interface MumsItem {
   excludedDates?: string[];
 }
 
-export const eventsVerifiedDate = "10 December 2026";
+export const eventsVerifiedDate = "11 December 2026";
 
 export const childFriendlyEvents: EventItem[] = [
   {
@@ -149,26 +149,6 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 26 November 2026 from the live BuyTickets listing. Gibraltar Cultural Services' festive papercraft workshop is at GEMA Art Gallery on 3 and 17 December, from 4:30pm to 5:30pm. It is for ages 6-12, costs £5, welcomes parents to take part, and asks families to contact the organiser in advance if a child needs additional support.",
-  },
-  {
-    slug: "danza-academy-choreography-competition-2026",
-    title: "Danza Academy's Choreography Competition 2026",
-    summary:
-      "A stage competition showcasing choreography from Danza Academy performers.",
-    status: "upcoming",
-    audience: "teens",
-    cost: "£15",
-    sortDate: "2026-12-10",
-    startLabel: "10 December 2026, 19:00",
-    venue: "Inces Hall Theatre",
-    ageLabel: "Dance students, teens and their families",
-    sourceName: "buytickets.gi",
-    sourceUrl:
-      "https://www.buytickets.gi/events/danza-academys-choreography-competition-2026-1416",
-    imageUrl:
-      "https://www.buytickets.gi/uploads/events/oPE6m_danza_academy_800x450.jpg",
-    note:
-      "Verified on 9 November 2026 from the live BuyTickets listing. Danza Academy's competition is at Inces Hall Theatre on Thursday 10 December at 7pm; tickets are £15. The organiser has not published a specific age range.",
   },
   {
     slug: "gibraltar-christmas-saturdays-2026",
