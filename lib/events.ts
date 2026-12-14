@@ -36,7 +36,7 @@ export interface MumsItem {
   excludedDates?: string[];
 }
 
-export const eventsVerifiedDate = "11 December 2026";
+export const eventsVerifiedDate = "14 December 2026";
 
 export const childFriendlyEvents: EventItem[] = [
   {
@@ -89,12 +89,11 @@ export const childFriendlyEvents: EventItem[] = [
     audience: "family",
     cost: "£18-£32; under-4s eat free",
     eventDates: [
-      { sortDate: "2026-12-12", startLabel: "12 December 2026, 14:30" },
       { sortDate: "2026-12-19", startLabel: "19 December 2026, 14:30" },
     ],
     endDate: "2026-12-19",
-    sortDate: "2026-12-12",
-    startLabel: "12-19 December 2026, Saturdays at 14:30",
+    sortDate: "2026-12-19",
+    startLabel: "19 December 2026, 14:30",
     venue: "Sunborn Gibraltar, Ocean Village",
     ageLabel: "Families; under-4s eat free",
     sourceName: "buytickets.gi",
@@ -112,12 +111,11 @@ export const childFriendlyEvents: EventItem[] = [
     audience: "family",
     cost: "£20-£48",
     eventDates: [
-      { sortDate: "2026-12-13", startLabel: "13 December 2026, 13:00" },
       { sortDate: "2026-12-20", startLabel: "20 December 2026, 13:00" },
     ],
     endDate: "2026-12-20",
-    sortDate: "2026-12-13",
-    startLabel: "13-20 December 2026, Sundays at 13:00",
+    sortDate: "2026-12-20",
+    startLabel: "20 December 2026, 13:00",
     venue: "Sunborn Gibraltar, Ocean Village",
     ageLabel: "Families",
     sourceName: "buytickets.gi",
@@ -151,31 +149,6 @@ export const childFriendlyEvents: EventItem[] = [
       "Verified on 26 November 2026 from the live BuyTickets listing. Gibraltar Cultural Services' festive papercraft workshop is at GEMA Art Gallery on 3 and 17 December, from 4:30pm to 5:30pm. It is for ages 6-12, costs £5, welcomes parents to take part, and asks families to contact the organiser in advance if a child needs additional support.",
   },
   {
-    slug: "gibraltar-christmas-saturdays-2026",
-    title: "Christmas Saturdays",
-    summary:
-      "Two festive Saturdays of community Christmas entertainment in Gibraltar.",
-    status: "upcoming",
-    audience: "family",
-    cost: "See organiser",
-    eventDates: [
-      {
-        sortDate: "2026-12-12",
-        startLabel: "12 December 2026",
-      },
-    ],
-    sortDate: "2026-12-12",
-    startLabel: "12 December 2026, 10:30-14:30",
-    venue: "Main Street, Casemates Square and Cathedral Square",
-    ageLabel: "All ages",
-    sourceName: "gibraltar.gov.gi",
-    sourceUrl:
-      "https://www.gibraltar.gov.gi/press-releases/christmas-saturdays-in-town-2026-8812026-12568",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 7 December 2026 from HM Government's official programme. The remaining Christmas Saturday brings family-friendly entertainment to Main Street on 12 December, including On-X, the St. Joseph's Upper Primary School Choir, bands and a Lindsay Olivero flamenco Zambomba.",
-  },
-  {
     slug: "believe-once-upon-a-christmas-2026",
     title: "Believe: Once Upon A Christmas",
     summary:
@@ -184,12 +157,11 @@ export const childFriendlyEvents: EventItem[] = [
     audience: "family",
     cost: "See organiser",
     eventDates: [
-      { sortDate: "2026-12-13", startLabel: "13 December 2026" },
       { sortDate: "2026-12-14", startLabel: "14 December 2026" },
     ],
     endDate: "2026-12-14",
-    sortDate: "2026-12-13",
-    startLabel: "13-14 December 2026",
+    sortDate: "2026-12-14",
+    startLabel: "14 December 2026",
     venue: "See organiser",
     ageLabel: "Entire family",
     sourceName: "visitgibraltar.gi",
