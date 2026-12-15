@@ -36,7 +36,7 @@ export interface MumsItem {
   excludedDates?: string[];
 }
 
-export const eventsVerifiedDate = "14 December 2026";
+export const eventsVerifiedDate = "15 December 2026";
 
 export const childFriendlyEvents: EventItem[] = [
   {
@@ -149,29 +149,6 @@ export const childFriendlyEvents: EventItem[] = [
       "Verified on 26 November 2026 from the live BuyTickets listing. Gibraltar Cultural Services' festive papercraft workshop is at GEMA Art Gallery on 3 and 17 December, from 4:30pm to 5:30pm. It is for ages 6-12, costs £5, welcomes parents to take part, and asks families to contact the organiser in advance if a child needs additional support.",
   },
   {
-    slug: "believe-once-upon-a-christmas-2026",
-    title: "Believe: Once Upon A Christmas",
-    summary:
-      "A festive Christmas spectacular featuring Danza Academy, the MAG band and Father Christmas.",
-    status: "upcoming",
-    audience: "family",
-    cost: "See organiser",
-    eventDates: [
-      { sortDate: "2026-12-14", startLabel: "14 December 2026" },
-    ],
-    endDate: "2026-12-14",
-    sortDate: "2026-12-14",
-    startLabel: "14 December 2026",
-    venue: "See organiser",
-    ageLabel: "Entire family",
-    sourceName: "visitgibraltar.gi",
-    sourceUrl:
-      "https://www.visitgibraltar.gi/events/believe-once-upon-a-christmas",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 7 December 2026 from Visit Gibraltar's live event listing. The Musicians Association of Gibraltar and Andria Olivares present this Christmas spectacular on 13 and 14 December, featuring Danza Academy, the MAG band and Father Christmas; the organiser describes it as an event for the entire family. Contact the organiser for venue, times and tickets.",
-  },
-  {
     slug: "christmas-on-strings-2026",
     title: "Concerts by Candlelight: Christmas on Strings",
     summary:
@@ -180,12 +157,11 @@ export const childFriendlyEvents: EventItem[] = [
     audience: "family",
     cost: "£15",
     eventDates: [
-      { sortDate: "2026-12-14", startLabel: "14 December 2026, 19:00" },
       { sortDate: "2026-12-15", startLabel: "15 December 2026, 19:00" },
     ],
     endDate: "2026-12-15",
-    sortDate: "2026-12-14",
-    startLabel: "14-15 December 2026, 19:00",
+    sortDate: "2026-12-15",
+    startLabel: "15 December 2026, 19:00",
     venue: "Holy Trinity Cathedral",
     ageLabel: "All ages",
     sourceName: "buytickets.gi",
@@ -428,6 +404,25 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 3 December 2026 from HM Government's official announcement. The afternoon programme at Casemates Square runs from 2pm to 6pm with DJs Nate, Johnny Harper and Michael Crome. Live music and entertainment resume from 10:30pm until 3am, with NY Collective, DJ Jonathan Collado, fireworks and a midnight countdown hosted by James Neish and Miss Gibraltar, Janelle Ticknell-Smith.",
+  },
+  {
+    slug: "sunborn-new-years-day-bubbly-breakfast-2027",
+    title: "New Year's Day Bubbly Breakfast at Barbary Restaurant & Bar",
+    summary:
+      "A New Year's Day breakfast buffet for families and friends at Sunborn Gibraltar.",
+    status: "upcoming",
+    audience: "family",
+    cost: "£20-£45",
+    sortDate: "2027-01-01",
+    startLabel: "1 January 2027, 10:00-15:00",
+    venue: "Barbary Restaurant & Bar, Sunborn Gibraltar",
+    ageLabel: "Families; children ages 4-12",
+    sourceName: "visitgibraltar.gi",
+    sourceUrl:
+      "https://www.visitgibraltar.gi/index.php/events/New-Years-Day-Bubbly-Breakfast-Sunborn",
+    imageUrl: "/blog/default-cover.svg",
+    note:
+      "Verified on 15 December 2026 from Visit Gibraltar's live event listing. The breakfast buffet runs from 10am to 3pm on New Year's Day at Barbary Restaurant & Bar, costing £45 per adult and £20 for children aged 4-12; contact Sunborn Gibraltar to book.",
   },
   {
     slug: "three-kings-cavalcade-2027",
