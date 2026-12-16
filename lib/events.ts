@@ -36,7 +36,7 @@ export interface MumsItem {
   excludedDates?: string[];
 }
 
-export const eventsVerifiedDate = "15 December 2026";
+export const eventsVerifiedDate = "16 December 2026";
 
 export const childFriendlyEvents: EventItem[] = [
   {
@@ -79,6 +79,24 @@ export const childFriendlyEvents: EventItem[] = [
       "https://images.theshopcalendar.com/event/300087/Copy_of_Copy_of_pottery_painting_%281%29.jpg?1789640812",
     note:
       "Verified on 12 November 2026 from Ditzy B's live Shop Calendar feed and ticket product. The calendar lists Drop-in Crafts for adults and teens on weekdays from 10:30am to 3:30pm, starting 1 December. The product lists a £15 standard ticket, ceramic painting from £10 plus the ceramic chosen, and alternative rates for project continuation or workshop/equipment use.",
+  },
+  {
+    slug: "ditzyb-kids-christmas-workshop-2026",
+    title: "Kid's Christmas Workshop",
+    summary:
+      "A festive craft workshop for children at DitzyB Arts & Craft Supplies.",
+    status: "upcoming",
+    audience: "kids",
+    cost: "£20",
+    sortDate: "2026-12-22",
+    startLabel: "22 December 2026; time see organiser",
+    venue: "DitzyB Arts & Craft Supplies, Main Street",
+    ageLabel: "All ages; under-6s must be accompanied",
+    sourceName: "Ditzy B",
+    sourceUrl: "https://www.ditzyb.store/products/kids-christmas-workshop",
+    imageUrl: "/blog/default-cover.svg",
+    note:
+      "Verified on 16 December 2026 from Ditzy B's live product listing. The £20 Christmas workshop is open to all ages; children under 6 must be accompanied.",
   },
   {
     slug: "tea-with-santa-sunborn-2026",
@@ -147,48 +165,6 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 26 November 2026 from the live BuyTickets listing. Gibraltar Cultural Services' festive papercraft workshop is at GEMA Art Gallery on 3 and 17 December, from 4:30pm to 5:30pm. It is for ages 6-12, costs £5, welcomes parents to take part, and asks families to contact the organiser in advance if a child needs additional support.",
-  },
-  {
-    slug: "christmas-on-strings-2026",
-    title: "Concerts by Candlelight: Christmas on Strings",
-    summary:
-      "A candlelit Christmas concert with a string quartet, Nathan Payas and soloists from the Gibraltar Youth Choir.",
-    status: "upcoming",
-    audience: "family",
-    cost: "£15",
-    eventDates: [
-      { sortDate: "2026-12-15", startLabel: "15 December 2026, 19:00" },
-    ],
-    endDate: "2026-12-15",
-    sortDate: "2026-12-15",
-    startLabel: "15 December 2026, 19:00",
-    venue: "Holy Trinity Cathedral",
-    ageLabel: "All ages",
-    sourceName: "buytickets.gi",
-    sourceUrl:
-      "https://www.buytickets.gi/events/concerts-by-candlelight-christmas-on-strings-1385",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 7 November 2026 from the live BuyTickets listing and Gibraltar Cultural Services' official announcement. The two performances begin at 7pm and cost £15, including mulled wine and mince pies.",
-  },
-  {
-    slug: "winter-arts-showcase-2026",
-    title: "Winter Arts Showcase",
-    summary:
-      "A festive evening celebrating Prior Park School Gibraltar students' creativity and achievement across the arts.",
-    status: "upcoming",
-    audience: "family",
-    cost: "£15",
-    sortDate: "2026-12-15",
-    startLabel: "15 December 2026, 17:45-19:00",
-    venue: "Sunborn Gibraltar, Ocean Village",
-    ageLabel: "School-age performers, families and supporters",
-    sourceName: "buytickets.gi",
-    sourceUrl: "https://www.buytickets.gi/events/winter-arts-showcase-1419",
-    imageUrl:
-      "https://www.buytickets.gi/uploads/events/ChbjU_WAS_2026_-_POSTER_TBC___800_x_450_px_.png",
-    note:
-      "Verified on 14 November 2026 from the live BuyTickets listing. Prior Park School Gibraltar's Winter Arts Showcase runs from 5:45pm to 7pm on Tuesday 15 December at Sunborn Gibraltar, with £15 tickets. The school describes it as a festive celebration of its students' creativity, talent and achievement across the arts.",
   },
   {
     slug: "baila-a-la-navidad-2026",
