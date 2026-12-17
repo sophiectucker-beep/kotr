@@ -36,7 +36,7 @@ export interface MumsItem {
   excludedDates?: string[];
 }
 
-export const eventsVerifiedDate = "16 December 2026";
+export const eventsVerifiedDate = "17 December 2026";
 
 export const childFriendlyEvents: EventItem[] = [
   {
@@ -165,24 +165,6 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 26 November 2026 from the live BuyTickets listing. Gibraltar Cultural Services' festive papercraft workshop is at GEMA Art Gallery on 3 and 17 December, from 4:30pm to 5:30pm. It is for ages 6-12, costs £5, welcomes parents to take part, and asks families to contact the organiser in advance if a child needs additional support.",
-  },
-  {
-    slug: "baila-a-la-navidad-2026",
-    title: "Baila a la Navidad",
-    summary:
-      "A family-centred flamenco Christmas show combining dance, villancicos and traditional rhythms.",
-    status: "upcoming",
-    audience: "family",
-    cost: "£20",
-    sortDate: "2026-12-16",
-    startLabel: "16 December 2026, 18:00",
-    venue: "John Mackintosh Hall",
-    ageLabel: "All ages",
-    sourceName: "buytickets.gi",
-    sourceUrl: "https://www.buytickets.gi/events/baila-a-la-navidad-1393",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 7 November 2026 from the live BuyTickets listing. David Morales brings flamenco dance, Christmas carols and traditional instruments to the John Mackintosh Hall at 6pm, with the organiser presenting it as a way to share festive traditions with younger generations.",
   },
   {
     slug: "bayside-christmas-concert-2026",
