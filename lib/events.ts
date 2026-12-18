@@ -36,7 +36,7 @@ export interface MumsItem {
   excludedDates?: string[];
 }
 
-export const eventsVerifiedDate = "17 December 2026";
+export const eventsVerifiedDate = "18 December 2026";
 
 export const childFriendlyEvents: EventItem[] = [
   {
@@ -142,48 +142,6 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 5 November 2026 from the live BuyTickets listing. The family buffet and Santa visit run on four Sundays at 1pm; booking is mandatory.",
-  },
-  {
-    slug: "gema-christmas-workshop-2026",
-    title: "Christmas Workshop",
-    summary:
-      "A hands-on festive papercraft workshop for children, with parents welcome to join the session.",
-    status: "upcoming",
-    audience: "kids",
-    cost: "£5",
-    eventDates: [
-      { sortDate: "2026-12-03", startLabel: "3 December 2026, 16:30-17:30" },
-      { sortDate: "2026-12-17", startLabel: "17 December 2026, 16:30-17:30" },
-    ],
-    endDate: "2026-12-17",
-    sortDate: "2026-12-03",
-    startLabel: "3 and 17 December 2026, 16:30-17:30",
-    venue: "GEMA Art Gallery, Line Wall Road",
-    ageLabel: "Ages 6-12; parents welcome",
-    sourceName: "buytickets.gi",
-    sourceUrl: "https://www.buytickets.gi/events/christmas-workshop-1431",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 26 November 2026 from the live BuyTickets listing. Gibraltar Cultural Services' festive papercraft workshop is at GEMA Art Gallery on 3 and 17 December, from 4:30pm to 5:30pm. It is for ages 6-12, costs £5, welcomes parents to take part, and asks families to contact the organiser in advance if a child needs additional support.",
-  },
-  {
-    slug: "bayside-christmas-concert-2026",
-    title: "Bayside Christmas Concert 2026",
-    summary:
-      "A festive evening of music, dance and drama presented by Bayside School students.",
-    status: "upcoming",
-    audience: "teens",
-    cost: "£8",
-    sortDate: "2026-12-17",
-    startLabel: "17 December 2026, 19:30",
-    venue: "Bayside School",
-    ageLabel: "School-age performers, families and supporters",
-    sourceName: "buytickets.gi",
-    sourceUrl:
-      "https://www.buytickets.gi/events/bayside-christmas-concert-2026-1428",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 1 December 2026 from the live BuyTickets listing. Bayside School's Music, Dance and Drama departments present festive entertainment on Thursday 17 December at 7:30pm; doors open at 7pm and tickets cost £8.",
   },
   {
     slug: "santa-claus-world-cup-xmas-weekend-2026",
