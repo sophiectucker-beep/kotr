@@ -36,7 +36,7 @@ export interface MumsItem {
   excludedDates?: string[];
 }
 
-export const eventsVerifiedDate = "18 December 2026";
+export const eventsVerifiedDate = "20 December 2026";
 
 export const childFriendlyEvents: EventItem[] = [
   {
@@ -99,28 +99,6 @@ export const childFriendlyEvents: EventItem[] = [
       "Verified on 16 December 2026 from Ditzy B's live product listing. The £20 Christmas workshop is open to all ages; children under 6 must be accompanied.",
   },
   {
-    slug: "tea-with-santa-sunborn-2026",
-    title: "Tea with Santa",
-    summary:
-      "A festive family afternoon tea with a visit to Santa's grotto and children's entertainment.",
-    status: "upcoming",
-    audience: "family",
-    cost: "£18-£32; under-4s eat free",
-    eventDates: [
-      { sortDate: "2026-12-19", startLabel: "19 December 2026, 14:30" },
-    ],
-    endDate: "2026-12-19",
-    sortDate: "2026-12-19",
-    startLabel: "19 December 2026, 14:30",
-    venue: "Sunborn Gibraltar, Ocean Village",
-    ageLabel: "Families; under-4s eat free",
-    sourceName: "buytickets.gi",
-    sourceUrl: "https://www.buytickets.gi/events/tea-with-santa-1404",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 5 November 2026 from the live BuyTickets listing. Tea with Santa runs on four Saturdays at 2:30pm, with a grotto visit, children's entertainment and festive afternoon tea served to the table. Booking is mandatory.",
-  },
-  {
     slug: "sunday-roast-with-santa-sunborn-2026",
     title: "Sunday Roast with Santa",
     summary:
@@ -142,25 +120,6 @@ export const childFriendlyEvents: EventItem[] = [
     imageUrl: "/blog/default-cover.svg",
     note:
       "Verified on 5 November 2026 from the live BuyTickets listing. The family buffet and Santa visit run on four Sundays at 1pm; booking is mandatory.",
-  },
-  {
-    slug: "santa-claus-world-cup-xmas-weekend-2026",
-    title: "Santa Claus & World Cup Xmas Weekend",
-    summary:
-      "A family Christmas event with tea and a visit with Santa, children’s meals and live music at Ocean Village.",
-    status: "upcoming",
-    audience: "family",
-    cost: "£7 per child for Tea with Santa",
-    sortDate: "2026-12-18",
-    startLabel: "18 December 2026, 10:30-15:30; Tea with Santa 11:30-15:30",
-    venue: "Café Fresco, Ocean Village",
-    ageLabel: "Families and children",
-    sourceName: "visitgibraltar.gi",
-    sourceUrl:
-      "https://www.visitgibraltar.gi/events/santa-claus-world-cup-xmas-weekend",
-    imageUrl: "/blog/default-cover.svg",
-    note:
-      "Verified on 9 December 2026 from Visit Gibraltar's live event listing. Tea with Santa costs £7 per child and includes a Santa visit and photo, a gift and a children's meal. The event also includes live music from midday; reserve Tea with Santa through the organiser.",
   },
   {
     slug: "gibraltars-big-zambomba-2026",
